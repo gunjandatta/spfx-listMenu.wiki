@@ -2,6 +2,8 @@
 
 This demo will give a step-by-step tutorial of creating custom list view commands. This solution will target the modern pages, and upgrades a previous [SP2013 JSLink](https://github.com/gunjandatta/sp-jsLinkMenu/wiki) code example.
 
+[[https://github.com/gunjandatta/spfx-listMenu/blob/master/images/test-2.png|alt=test 2]]
+
 ## Required Tools/Configuration
 
 - [NodeJS](https://nodejs.org/en/)
